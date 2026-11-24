@@ -5,9 +5,10 @@ regulate AI, crypto or the internet but cannot convert a file to PDF."""
 import os
 
 SENTENCE = (
-    "The lawmakers who want to regulate AI held a long hearing about the "
-    "internet, and then discovered that none of them could convert their "
-    "own report into a PDF."
+    "The committee subpoenaed the algorithm, cross-examined the cloud, and "
+    "empaneled a bipartisan task force on the future of the internet \u2014 "
+    "then adjourned early, unanimously defeated by a Word document that "
+    "refused to become a PDF."
 )
 
 
